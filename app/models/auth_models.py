@@ -10,7 +10,7 @@ class CitizenRegister(BaseModel):
     email: EmailStr
     mobile: str
     address: str
-    village: str = "Sarahi"
+    village: str = "Sarahii"
     pincode: str
     password: str
 
